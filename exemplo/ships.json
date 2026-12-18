@@ -1,0 +1,20 @@
+{
+ "scenarios": [
+  {
+   "name": "Example meadow ship",
+   "population": 3000,
+   "voyage_years": 400,
+   "biome_area_m2": 260000,
+   "recycling": 0.97,
+   "decks": 10
+  },
+  {
+   "name": "Example seed ship",
+   "population": 600,
+   "voyage_years": 800,
+   "biome_area_m2": 40000,
+   "recycling": 0.94,
+   "decks": 5
+  }
+ ]
+}
