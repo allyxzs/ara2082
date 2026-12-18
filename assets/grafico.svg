@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420">
+<rect width="720" height="420" fill="#070b12"/>
+<text x="36" y="48" fill="#e8eef7" font-family="sans-serif" font-size="24" font-weight="bold">Generation Ship Notebook — demo resilience</text>
+<text x="36" y="90" fill="#9fb2c8" font-family="sans-serif" font-size="15">Cathedral Hull (fictional) · 8 generations</text>
+<rect x="36" y="100" width="555.5" height="26" rx="8" fill="#38bdf8"/>
+<text x="603.5" y="119" fill="#e0f2fe" font-family="sans-serif" font-size="16" font-weight="bold">99.2</text>
+<text x="36" y="166" fill="#9fb2c8" font-family="sans-serif" font-size="15">Long Meadow (fictional) · 13 generations</text>
+<rect x="36" y="176" width="519.1" height="26" rx="8" fill="#38bdf8"/>
+<text x="567.1" y="195" fill="#e0f2fe" font-family="sans-serif" font-size="16" font-weight="bold">92.7</text>
+<text x="36" y="242" fill="#9fb2c8" font-family="sans-serif" font-size="15">Ark of Small Hours (fictional) · 36 generations</text>
+<rect x="36" y="252" width="336.0" height="26" rx="8" fill="#38bdf8"/>
+<text x="384.0" y="271" fill="#e0f2fe" font-family="sans-serif" font-size="16" font-weight="bold">60.0</text>
+<text x="36" y="318" fill="#9fb2c8" font-family="sans-serif" font-size="15">Thin Seed (fictional) · 56 generations</text>
+<rect x="36" y="328" width="243.0" height="26" rx="8" fill="#38bdf8"/>
+<text x="291.0" y="347" fill="#e0f2fe" font-family="sans-serif" font-size="16" font-weight="bold">43.4</text>
+<text x="36" y="402" fill="#8fa4bd" font-family="sans-serif" font-size="13">Fictional ships · thought experiment · ARA 2082</text>
+</svg>
